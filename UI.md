@@ -1,5 +1,4 @@
 ### Главная страница
-
 ![](https://github.com/MariEliseeva/Ssa/blob/master/images/mainPage.jpeg)
 
 ### Проигрывание музыки для второго игрока
