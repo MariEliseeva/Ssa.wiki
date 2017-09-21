@@ -13,3 +13,7 @@
 ### Выбор ответа
 
 ![](https://raw.githubusercontent.com/MariEliseeva/Ssa/master/images/Quess.jpg)
+
+### Рейтинг
+
+![](https://raw.githubusercontent.com/MariEliseeva/Ssa/master/images/Top.jpg)
