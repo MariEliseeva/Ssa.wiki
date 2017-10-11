@@ -1,1 +1,1 @@
-![](https://github.com/MariEliseeva/Ssa/blob/master/images/architecture.jpg)
+![](https://raw.githubusercontent.com/MariEliseeva/Ssa/master/images/architecture.jpg)
