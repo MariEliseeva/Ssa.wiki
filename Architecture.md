@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/MariEliseeva/Ssa/master/images/architecture.jpg)
